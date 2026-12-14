@@ -2,8 +2,8 @@
 
 [![make.fun](https://make.fun/badge/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64)
 
-![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64/addanz7/makefun-late-excuse-dec14b-src/rank.svg)
-![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64/addanz7/makefun-late-excuse-dec14b-src/reward.svg)
+![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64/addanz7/makefun-late-excuse-dec14-src/rank.svg)
+![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64/addanz7/makefun-late-excuse-dec14-src/reward.svg)
 
 A one-line excuse for being late, written for the make.fun bounty "One Line: The Funniest Excuse for Being Late". The joke pairs a very specific, mundane mishap — getting trapped in a hoodie — with stubborn pride about not asking for help, which is what makes the excuse feel both ridiculous and oddly believable.
 
